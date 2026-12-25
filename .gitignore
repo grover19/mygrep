@@ -1,0 +1,4 @@
+mygrep
+mygrep-debug
+*.dSYM/
+.DS_Store
