@@ -1,6 +1,7 @@
 # mygrep
 
 A grep clone in C++, built one step at a time.
+This is a programming project just for the sake of practicing programming.
 
 ## Commands
 
